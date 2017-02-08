@@ -19,3 +19,5 @@ To see how Diplomata works go to the example scene in *Diplomata > Example > Exa
 **[[Influence]]**
 
 All reaction are based on how the choices influence the character using fuzzy logic.
+
+[[Next Page - Influence >>|Influence]]
