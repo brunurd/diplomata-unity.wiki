@@ -5,3 +5,17 @@
 #**Welcome**
 
 This is the Diplomata wiki page.
+
+  * Introduction
+    * [[Home]]
+    * [[Getting Started]]
+    * [[Influence]]
+    * [[Message Manager Window]]
+    * [[Custom GUI]]
+  * Preferences
+    * [[Preferences]]
+    * [[Language Setup]]
+  * Classes
+    * [[Manager]]
+    * [[Character]]
+    * [[Message]]
