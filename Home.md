@@ -18,3 +18,4 @@ This is the Diplomata wiki page.
     * [[Manager]]
     * [[Character]]
     * [[Message]]
+    * [[Events]]
