@@ -1,1 +1,12 @@
-#**Getting Started**
+##Download package  
+
+For last version of unitypackge go to: [[https://github.com/lavaleak/diplomata/releases]]  
+
+
+---
+
+
+##Adding to project  
+
+
+To add Diplomata for your Unity project you just need to import the unitypackage, in Assets > Import Package > Custom Package.  
