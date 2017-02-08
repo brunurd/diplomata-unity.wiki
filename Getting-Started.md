@@ -1,6 +1,6 @@
 **Download package**  
 
-For last version of unitypackge go to: [[https://github.com/lavaleak/diplomata/releases]]  
+For last version of unitypackge go to: [[https://github.com/lavaleak/diplomata/releases]].  
 
 ---
 
