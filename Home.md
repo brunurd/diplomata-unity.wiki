@@ -7,7 +7,6 @@
 This is the Diplomata wiki page.
 
   * Introduction
-    * [[Home]]
     * [[Getting Started]]
     * [[Influence]]
     * [[Message Manager Window]]
