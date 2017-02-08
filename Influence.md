@@ -1,8 +1,9 @@
 **Influence attribute**  
 
 
-Influence is a character attribute, a byte in a range from 0 to 100, started in 50.  
+Influence is a public character property, a byte in a range from 0 to 100, started in 50.  
 100 is completely influented by player, 0 is not influenced.  
+In every player choice has a statement to run the method *SetInfluece()* for update the influence to a new value.  
 
 
 ---  
