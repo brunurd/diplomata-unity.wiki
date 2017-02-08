@@ -1,5 +1,5 @@
+  * [[Home]]
   * Introduction
-    * [[Home]]
     * [[Getting Started]]
     * [[Influence]]
     * [[Message Manager Window]]
