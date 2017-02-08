@@ -11,3 +11,4 @@
     * [[Manager]]
     * [[Character]]
     * [[Message]]
+    * [[Events]]
