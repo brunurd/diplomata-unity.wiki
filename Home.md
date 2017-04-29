@@ -1,4 +1,4 @@
-![logo](https://raw.githubusercontent.com/lavaleak/diplomata/master/Diplomata/Editor/Resources/DIPLOMATA-logo.png)
+![logo](https://raw.githubusercontent.com/lavaleak/diplomata/master/DIPLOMATA-Logo_CC-BY-ND_by-Bruno-Araujo.png)
 
 ---
 
