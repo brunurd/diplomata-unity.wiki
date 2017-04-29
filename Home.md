@@ -4,7 +4,7 @@
 ---
 
 
-#**Welcome**
+# **Welcome**
 
 This is the Diplomata wiki page.
 
