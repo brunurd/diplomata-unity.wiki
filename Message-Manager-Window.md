@@ -1,1 +1,0 @@
-Message Manager Window
