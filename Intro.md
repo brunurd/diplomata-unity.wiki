@@ -1,1 +1,0 @@
-This is the Diplomata `1.0.3` documentation.
