@@ -1,5 +1,6 @@
-Welcome to the Diplomata `1.0.3` documentation.  
+[[images/DIPLOMATA-Logo_CC-BY-ND_by-Bruno-Araujo.png]]
 
+Welcome to the Diplomata `1.0.3` documentation.  
 Learn about the entities, understand the concepts and learn how to use the Diplomata to create content for you game or interactive application.  
 
 # Table of contents
