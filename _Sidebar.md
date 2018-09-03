@@ -1,4 +1,5 @@
 # Table of contents
+- [[Home]]
 - [[How to Use (Getting Started)|Using Diplomata plugin]] - Learn to create content using Diplomata.
   - Characters
   - Interactables
