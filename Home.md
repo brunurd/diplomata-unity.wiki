@@ -5,5 +5,22 @@ Learn about the entities, understand the concepts and learn how to use the Diplo
 
 # Table of contents
 - [[How to Use|Using Diplomata plugin]] - Learn to create content using Diplomata.
+  - Characters
+  - Interactables
+  - Contexts
+  - Columns
+  - Messages
+  - Conditions
+  - Effects
+  - Global Flags
+  - Quests
+  - Inventory
+
 - [[Scripting|Writing Diplomata scripts]] - Learn to implement the Diplomata in your application.
-- [[Contribute|Contributing]] - How to contribute to the source code.
+  - Create a canvas
+  - Get and set flags
+  - Inventory management
+  - Quests and quest log
+
+- [[Contribute|Contributing]] - How to contribute to the source code or the documentation.
+  - Guidelines
