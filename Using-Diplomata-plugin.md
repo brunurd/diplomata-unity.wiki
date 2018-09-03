@@ -8,7 +8,9 @@ What determine what message of the column is the right one is how you configure 
 Besides that, every column have a emitter, a character, and every column amount is part of a context, the game could be separated by contexts, for example, a context before a boss battle and a context after a boss battle.  
 And been a character based system means that every context list is part of a character, because to trigger this context the player need to interact with that character.  
 
-This is an overly brief explanation, but covering all the cited parts will be much easier to understand and to use.
+This is an overly brief explanation, but covering all the cited parts will be much easier to understand and to use.  
+
+# Getting Started
 
 ## Preferences
 
