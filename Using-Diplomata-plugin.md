@@ -10,7 +10,9 @@ And been a character based system means that every context list is part of a cha
 
 This is an overly brief explanation, but covering all the cited parts will be much easier to understand and to use.  
 
-# Getting Started
+# Getting Started  
+
+To start with Diplomata you can clone the repository inside your Assets folder or just import the unity package.
 
 ## Preferences
 
