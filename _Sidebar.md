@@ -1,5 +1,5 @@
 # Table of contents
-- [[How to Use|Using Diplomata plugin]] - Learn to create content using Diplomata.
+- [[How to Use (Getting Started)|Using Diplomata plugin]] - Learn to create content using Diplomata.
   - Characters
   - Interactables
   - Contexts
