@@ -1,17 +1,3 @@
-## Overall concept  
-Diplomata is a Unity plugin inspired by [Twine](http://twinery.org/), like [Fungus](http://fungusgames.com/) and [Yarn](https://github.com/InfiniteAmmoInc/Yarn), but **is not node based**.  
-
-[[images/messages.PNG]]
-
-The main idea behind Diplomata is to be spreadsheet-like and character-based system. The messages are cells in a order from top to bottom and left to right.  
-
-What determine what message of the column is the right one is how you configure the conditions, for example if the first one in the the first column has the condition to be active only with a specific item and the player don't have that item the game goes to the second message of the column.  
-
-Besides that, every column have a emitter, a character, and every column amount is part of a context, the game could be separated by contexts, for example, a context before a boss battle and a context after a boss battle.  
-And been a character based system means that every context list is part of a character, because to trigger this context the player need to interact with that character.  
-
-This is an overly brief explanation, but covering all the cited parts will be much easier to understand and to use.  
-
 # Getting Started  
 
 From now Diplomata is not in the Asset Store, but it is a milestone for `Diplomata 1.1`.
