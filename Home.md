@@ -6,7 +6,7 @@ Learn about the entities, understand the concepts and learn how to use the Diplo
 
 ## What is Diplomata?
   
-Diplomata is a Unity multi language dialogues content manager system and editor extension inspired by [Twine](http://twinery.org/), like [Fungus](http://fungusgames.com/) and [Yarn](https://github.com/InfiniteAmmoInc/Yarn), but **is not node based**.  
+Diplomata is a Unity multi language dialogues content management system and editor extension inspired by [Twine](http://twinery.org/), like [Fungus](http://fungusgames.com/) and [Yarn](https://github.com/InfiniteAmmoInc/Yarn), but **is not node based**.  
 
 Diplomata manage optionally other contents of a game like characters, inventory, quests, animations and sprites.
 
