@@ -14,6 +14,8 @@ This is an overly brief explanation, but covering all the cited parts will be mu
 
 # Getting Started  
 
+From now Diplomata is not in the Asset Store, but it is a milestone for `Diplomata 1.1`.
+
 To start with Diplomata you can clone the repository inside your Assets folder or just import the [unitypackage](https://github.com/lavaleak/diplomata-unity/releases).
 
 ```sh
