@@ -10,6 +10,8 @@ Diplomata is a Unity multi language dialogues content management system and edit
 
 Diplomata manage optionally other contents of a game like characters, inventory, quests, animations and sprites.
 
+Idealized for screenwriters, game designers, programmers and hobbyist writers, to configure and apply dialogues in any type of game.
+
 [[images/messages.PNG]]
 
 The main idea behind Diplomata is to be spreadsheet-like and a character-based system. The messages are cells in a order from top to bottom and left to right.  
