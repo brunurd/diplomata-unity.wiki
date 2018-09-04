@@ -1,5 +1,5 @@
 ## Overall concept  
-Diplomata is a Unity plugin inspired by [Twine](http://twinery.org/), like [Fungus](http://fungusgames.com/) and [Yarn](https://github.com/InfiniteAmmoInc/Yarn), but is not node based.  
+Diplomata is a Unity plugin inspired by [Twine](http://twinery.org/), like [Fungus](http://fungusgames.com/) and [Yarn](https://github.com/InfiniteAmmoInc/Yarn), but **is not node based**.  
 
 The main idea behind Diplomata is to be spreadsheet-like and character-based system. The messages are cells in a order from top to bottom and left to right.  
 
