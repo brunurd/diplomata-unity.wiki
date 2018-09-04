@@ -6,7 +6,7 @@ using "LavaLeak.Diplomata";
 
 ## JSON's
 
-All the project static data are stored in the folder `Assets/Resources/Diplomata/` in JSON's files.
+All the project static data will be stored in the folder `Assets/Resources/Diplomata/` in JSON's files and will be loaded in the game on the first call of `DiplomataManager.Data` or `DiplomataManager.PreLoadData()`.
 
 ## Diplomata Manager
 
