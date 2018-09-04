@@ -21,5 +21,7 @@ Learn about the entities, understand the concepts and learn how to use the Diplo
   - Get and set flags
   - Inventory management
   - Quests and quest log
+  - Persistent Data (Save & Load)
+  - Extensions
 - [[Contribute|Contributing]] - How to contribute to the source code or the documentation.
   - Guidelines
