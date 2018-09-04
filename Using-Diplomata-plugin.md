@@ -1,6 +1,8 @@
 ## Overall concept  
 Diplomata is a Unity plugin inspired by [Twine](http://twinery.org/), like [Fungus](http://fungusgames.com/) and [Yarn](https://github.com/InfiniteAmmoInc/Yarn), but **is not node based**.  
 
+[[images/messages.PNG]]
+
 The main idea behind Diplomata is to be spreadsheet-like and character-based system. The messages are cells in a order from top to bottom and left to right.  
 
 What determine what message of the column is the right one is how you configure the conditions, for example if the first one in the the first column has the condition to be active only with a specific item and the player don't have that item the game goes to the second message of the column.  
@@ -42,4 +44,3 @@ On click in `Edit Messages` will be open the context list menu, here you can add
 [[images/context-list.PNG]]
 
 On click in edit messages of the context you will see the main window of Diplomata, where you can add a column, set a emitter to the column and in the column you can add messages. On click in a message the sidebar will show extra settings of that message, where you can do things like a add a condition or tell if it message is a choice or not.  
-[[images/messages.PNG]]
