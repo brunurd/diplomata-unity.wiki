@@ -5,7 +5,7 @@
 ### Diplomata Concepts
 High concepts of the plugin.
 - [[Spreadsheet Dialogue Tree Style|Home]]
-- [[Language Management|Home]]
+- [[Localization|Home]]
 - [[Unity Serialization Concessions|Home]]
 - [[Characters attributes and influence|Home]]
 - [[Characters x Interactables|Home]]
