@@ -1,12 +1,14 @@
 # Table of contents
 ### Main
 - [[Home]]
-- [[How to Use (Getting Started)|Using Diplomata plugin]]
+- [[Usage (Getting Started)|Using Diplomata plugin]]
 ### Diplomata Concepts
 High concepts of the plugin.
 - [[Spreadsheet Dialogue Tree Style|Home]]
 - [[Language Management|Home]]
 - [[Unity Serialization Concessions|Home]]
+- [[Characters attributes and influence|Home]]
+- [[Characters x Interactables|Home]]
 ### Entities
 The Diplomata entities explained.
 - [[Characters|Home]]
