@@ -106,11 +106,11 @@ public class MessageBox : MonoBehaviour
 
 Here we get the text reference from the first child gameObject, assuming that the current gameObject is just a object with a background Image.  
 
-In the `ShowMessage()` method we use the `ShowMessageContentSubtitle()` method from the `DiplomataTalkable` to get the current message content, and in the `Update` is a example of input check to confirm if the player read the message and want to go to the next message, for that the `DiplomataTalkable` have the method `NextMessage()` and after that exists the `choiceMenu` check again to show the Choose Menu if necessary.  
+In the `ShowMessage()` method we use the `ShowMessageContentSubtitle()` method from the `DiplomataTalkable` to get the current message content, and in the `Update` is a example of input check to confirm if the player read the message and want to go to the next message, for that the `DiplomataTalkable` have the method `NextMessage()` and after that exists the `choiceMenu` check again to show the choices menu if necessary.  
 
 ## ChoicesMenu
 
-The choose menu, with methods enabled just for `DiplomataCharacter`, let's see:
+The choices menu, with methods enabled just for `DiplomataCharacter`, let's see:
 
 ```C#
 using System.Collections.Generic;
