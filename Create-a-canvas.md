@@ -7,6 +7,9 @@ The simplest way is split in three `MonoBehaviour` classes, one for the main Dia
 For the main canvas, it will manage the other two classes, take a look in the code before explain:
 
 ```C#
+using UnityEngine;
+using LavaLeak.Diplomata;
+
 public class DialogueController : MonoBehaviour
 {
   [Header("Dialogue components references")]
