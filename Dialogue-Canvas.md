@@ -154,13 +154,23 @@ public class ChoicesMenu : MonoBehaviour
       choiceButton.GetComponent<Button>().onClick.AddListener(delegate
       {
         character.ChooseMessage(choice);
-        gameObject.SetActive(false);
+        character.NextMessage();
+
+        if (!character.choiceMenu)
+        {
+          messageBox.ShowMessage(character.ShowMessageContentSubtitle());
+        }
+
         for (int j = 2; j < transform.childCount; j++)
         {
           GameObject.Destroy(transform.GetChild(j).gameObject);
         }
-        character.NextMessage();
-        messageBox.ShowMessage(character.ShowMessageContentSubtitle());
+        gameObject.SetActive(false);
+        
+        if (character.choiceMenu)
+        {
+          Choose();
+        }
       });
     }
   }
