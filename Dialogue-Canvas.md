@@ -81,7 +81,7 @@ public class MessageBox : MonoBehaviour
     if (DiplomataManager.IsTalking && talkable != null)
     {
       // Here use the input of your preference.
-      if (Input.anyKeyDown)
+      if (Input.anyKeyDown && !choicesMenu.activeSelf)
       {
         talkable.NextMessage();
         if (talkable.choiceMenu)
