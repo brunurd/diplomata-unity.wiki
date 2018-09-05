@@ -24,7 +24,7 @@ The Diplomata entities explained.
 ### Scripting
 Learn to implement the Diplomata in your application.  
 - [[General|Writing Diplomata scripts]]
-- [[Create a canvas|Home]]
+- [[Dialogue Canvas]]
 - [[Get and set flags|Home]]
 - [[Inventory management|Home]]
 - [[Quests and quest log|Home]]
