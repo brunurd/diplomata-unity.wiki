@@ -1,6 +1,6 @@
 The first step in the implementation of Diplomata is create a Unity UI canvas with your script calling `DiplomataManager` and `DiplomataTalkable` methods.  
 
-The simplest way is split in three `MonoBehaviour` classes, one for the main Dialogue, one for the message box and other for the choices menu. Let's call those script `DialogueController`, `MessageBox` and `ChooseMenu` and take a look in order.  
+The simplest way is split in three `MonoBehaviour` classes, one for the main Dialogue, one for the message box and other for the choices menu. Let's call those script `DialogueController`, `MessageBox` and `ChoicesMenu` and take a look in order.  
 
 ## DialogueController
 
@@ -14,17 +14,17 @@ public class DialogueController : MonoBehaviour
 {
   [Header("Dialogue components references")]
   public MessageBox MessageBox;
-  public ChooseMenu ChooseMenu;
+  public ChoicesMenu ChoicesMenu;
 
   public void StartDialogue(DiplomataTalkable talkable)
   {
     talkable.StartTalk();
-    ChooseMenu.Init(talkable, MessageBox);
-    MessageBox.Init(talkable, ChooseMenu);
+    ChoicesMenu.Init(talkable, MessageBox);
+    MessageBox.Init(talkable, ChoicesMenu);
 
     if (talkable.choiceMenu)
     {
-      ChooseMenu.Choose();
+      ChoicesMenu.Choose();
     }
     else
     {
@@ -36,7 +36,7 @@ public class DialogueController : MonoBehaviour
 
 Here is used the `DiplomataTalkable` method `StartTalk()` and a field called `choiceMenu` a boolean flag to know if the current message is a choice or not. The other methods are local and not created yet.  
 
-For the `MessageBox` and `ChooseMenu` we need create a `Init` method to set the current `talkable` and get a reference one to the other. And for each one we have a specific main method, the `Choose()` and the `ShowMessage()`.
+For the `MessageBox` and `ChoicesMenu` we need create a `Init` method to set the current `talkable` and get a reference one to the other. And for each one we have a specific main method, the `Choose()` and the `ShowMessage()`.
 
 ## MessageBox
 
@@ -51,17 +51,17 @@ public class MessageBox : MonoBehaviour
 {
   private Text text;
   private DiplomataTalkable talkable;
-  private ChooseMenu chooseMenu;
+  private ChoicesMenu choicesMenu;
 
   private void Awake()
   {
     text = gameObject.GetComponentInChildren<Text>();
   }
 
-  public void Init(DiplomataTalkable talkable, ChooseMenu chooseMenu)
+  public void Init(DiplomataTalkable talkable, ChoicesMenu choicesMenu)
   {
     this.talkable = talkable;
-    this.chooseMenu = chooseMenu;
+    this.choicesMenu = choicesMenu;
   }
 
   public void ShowMessage(string content)
@@ -87,7 +87,7 @@ public class MessageBox : MonoBehaviour
         if (talkable.choiceMenu)
         {
           gameObject.SetActive(false);
-          chooseMenu.Choose();
+          choicesMenu.Choose();
         }
         else
         {
@@ -108,7 +108,7 @@ Here we get the text reference from the first child gameObject, assuming that th
 
 In the `ShowMessage()` method we use the `ShowMessageContentSubtitle()` method from the `DiplomataTalkable` to get the current message content, and in the `Update` is a example of input check to confirm if the player read the message and want to go to the next message, for that the `DiplomataTalkable` have the method `NextMessage()` and after that exists the `choiceMenu` check again to show the Choose Menu if necessary.  
 
-## ChooseMenu
+## ChoicesMenu
 
 The choose menu, with methods enabled just for `DiplomataCharacter`, let's see:
 
@@ -118,7 +118,7 @@ using LavaLeak.Diplomata;
 using UnityEngine;
 using UnityEngine.UI;
 
-public class ChooseMenu : MonoBehaviour
+public class ChoicesMenu : MonoBehaviour
 {
   [Header("Button to instantiate")]
   public Button Button;
