@@ -44,6 +44,7 @@ The text box of the game, it shows the current message content, let's see:
 
 ```C#
 using UnityEngine;
+using UnityEngine.UI;
 using LavaLeak.Diplomata;
 
 public class MessageBox : MonoBehaviour
@@ -63,12 +64,15 @@ public class MessageBox : MonoBehaviour
     this.chooseMenu = chooseMenu;
   }
 
-  public void ShowMessage()
+  public void ShowMessage(string content)
   {
     if (talkable != null)
     {
-      if (!gameObject.activeSelf && DiplomataManager.IsTalking) gameObject.SetActive(true);
-      text.text = talkable.ShowMessageContentSubtitle();
+      if (!gameObject.activeSelf && DiplomataManager.IsTalking)
+      {
+        gameObject.SetActive(true);
+      }
+      text.text = content;
     }
   }
 
@@ -87,7 +91,7 @@ public class MessageBox : MonoBehaviour
         }
         else
         {
-          ShowMessage();
+          ShowMessage(talkable.ShowMessageContentSubtitle());
         }
       }
     }
@@ -99,3 +103,70 @@ public class MessageBox : MonoBehaviour
   }
 }
 ```
+
+Here we get the text reference from the first child gameObject, assuming that the current gameObject is just a object with a background Image.  
+
+In the `ShowMessage()` method we use the `ShowMessageContentSubtitle()` method from the `DiplomataTalkable` to get the current message content, and in the `Update` is a example of input check to confirm if the player read the message and want to go to the next message, for that the `DiplomataTalkable` have the method `NextMessage()` and after that exists the `choiceMenu` check again to show the Choose Menu if necessary.  
+
+## ChooseMenu
+
+The choose menu, with methods enabled just for `DiplomataCharacter`, let's see:
+
+```C#
+using System.Collections.Generic;
+using LavaLeak.Diplomata;
+using UnityEngine;
+using UnityEngine.UI;
+
+public class ChooseMenu : MonoBehaviour
+{
+  [Header("Button to instantiate")]
+  public Button Button;
+
+  private DiplomataCharacter character;
+  private MessageBox messageBox;
+
+  private void Awake()
+  {
+    Button.gameObject.SetActive(false);
+  }
+
+  public void Init(DiplomataTalkable talkable, MessageBox messageBox)
+  {
+    if (talkable.GetType() != typeof(DiplomataInteractable))
+      this.character = (DiplomataCharacter) talkable;
+    this.messageBox = messageBox;
+  }
+
+  public void Choose()
+  {
+    if (!gameObject.activeSelf) gameObject.SetActive(true);
+    List<string> choices = character.MessageChoices();
+    messageBox.ShowMessage(character.GetLastMessageContent());
+
+    foreach (string choice in choices)
+    {
+      GameObject choiceButton = GameObject.Instantiate(Button.gameObject);
+      choiceButton.SetActive(true);
+      choiceButton.transform.SetParent(transform);
+      choiceButton.transform.localScale = new Vector3(1, 1, 1);
+      choiceButton.GetComponentInChildren<Text>().text = choice;
+      choiceButton.GetComponent<Button>().onClick.AddListener(delegate
+      {
+        character.ChooseMessage(choice);
+        gameObject.SetActive(false);
+        for (int j = 2; j < transform.childCount; j++)
+        {
+          GameObject.Destroy(transform.GetChild(j).gameObject);
+        }
+        character.NextMessage();
+        messageBox.ShowMessage(character.ShowMessageContentSubtitle());
+      });
+    }
+  }
+}
+```
+
+The `MessageChoices()` in the `Choose()` method returns a list with the choices strings and the `ChooseMessage()` set the choice made by the player. For that above has a foreach example where is instantiated a button with a `onClick` event for each choice item in the list.  
+
+Those is a very basic implementation of the Diplomata dialogue, from here you can expand the scripts to fit your project needs.
